@@ -100,10 +100,14 @@ Configure the required environment variables and run:
 EmployeeManagementSystemApplication.java
 ```
 
-The application runs at:
+
+The application runs on port `9192`.
+
+**Note:** This is a REST API backend application, not a frontend website. Use Postman to access and test the APIs. Protected endpoints require JWT authentication.
+
 
 ```text
-http://localhost:9192
+Base URL: http://localhost:9192
 ```
 
 ## API Endpoints
